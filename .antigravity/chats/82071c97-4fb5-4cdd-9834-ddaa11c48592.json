@@ -3,7 +3,7 @@
   "name": "Build a landing page for my",
   "createdAt": "2026-12-09T11:24:34.351Z",
   "filename": "82071c97-4fb5-4cdd-9834-ddaa11c48592.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "67c9758b-31e9-42b9-b83c-b81e8332afef",
@@ -15,6 +15,90 @@
       "parent_message_id": null,
       "created_at": "2026-12-09T11:26:25.898Z",
       "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "c9beed0c-175a-49e2-99d6-90fae6428a82",
+      "role": "agent",
+      "content": "I'd love to build that for you! Tell me a bit about your business so I can tailor the page:\n\n1. **Business name & what you do** (a sentence or two is plenty)\n2. **Main goal / call-to-action** (e.g., book a call, contact form, join a waitlist, browse services)\n3. **Look & feel** (e.g., clean & minimal, bold & modern, warm & friendly, dark & sleek) — plus any brand colors if you have them\n4. **Anything specific to include** (services, pricing, location, contact details/social links — or I can start with placeholder copy you can tweak later)\n\nShare as much or as little as you'd like, and I'll get started.",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "67c9758b-31e9-42b9-b83c-b81e8332afef",
+      "created_at": "2026-12-09T11:26:46.922Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "3de524bf-3251-491b-8e02-26cd962fd792",
+      "role": "user",
+      "content": "عربي",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-09T11:26:46.928Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "4cf9b463-8966-437c-89d8-1bb24fb06c40",
+      "role": "agent",
+      "content": "Your weekly Google allowance for this model is used up.\nIt comes back in about 2 hours.\nTwo ways to keep going now:\n- Pick another model in the app — each family has its own allowance, and the picker shows what's left.\n- Get more from Google: https://antigravity.google/g1-upgrade",
+      "status": "error",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "3de524bf-3251-491b-8e02-26cd962fd792",
+      "created_at": "2026-12-09T11:26:50.923Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "7127357a-d883-40e7-bc66-d4c4a014f27e",
+      "role": "user",
+      "content": "تحدث بالعربي",
+      "status": "pending",
+      "model": "claude-opus-5-5-low",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-09T11:27:23.473Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "d30f0ddb-15ab-4d90-b863-7aea43200068",
+      "role": "agent",
+      "content": "بكل سرور! سأتحدث معك بالعربية من الآن. 😊\n\nلأصمم لك صفحة هبوط مناسبة لنشاطك التجاري، أخبرني من فضلك:\n\n1. **اسم النشاط وماذا تقدّم** (جملة أو جملتان تكفي)\n2. **الهدف الرئيسي من الصفحة**: مثلاً حجز موعد، التواصل عبر واتساب، طلب منتج، أو عرض الخدمات\n3. **الشكل والطابع**: بسيط وأنيق، عصري وجريء، دافئ وودود، أو داكن وفخم، وألوان علامتك التجارية إن وُجدت\n4. **محتوى تريد إضافته**: الخدمات، الأسعار، الموقع، أرقام التواصل وحسابات التواصل الاجتماعي. ويمكنني أيضاً البدء بنصوص مؤقتة تعدّلها لاحقاً\n\nاكتب ما يتوفر لديك وسأبدأ فوراً، وستكون الصفحة باللغة العربية ومن اليمين إلى اليسار.",
+      "status": "completed",
+      "model": "claude-opus-5-5-low",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "7127357a-d883-40e7-bc66-d4c4a014f27e",
+      "created_at": "2026-12-09T11:27:32.275Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "fa51ac23-7fcc-472c-a33d-8d684b9c3ad8",
+      "role": "user",
+      "content": "هل انت مرتبط بالكمبيوتر؟",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-09T11:27:46.397Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "74c45f28-f1a2-4909-bcde-756bc74f034a",
+      "role": "agent",
+      "content": "Your weekly Google allowance for this model is used up.\nIt comes back in about 2 hours.\nTwo ways to keep going now:\n- Pick another model in the app — each family has its own allowance, and the picker shows what's left.\n- Get more from Google: https://antigravity.google/g1-upgrade",
+      "status": "error",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "fa51ac23-7fcc-472c-a33d-8d684b9c3ad8",
+      "created_at": "2026-12-09T11:27:49.560Z",
+      "sender": "macOS",
       "is_cancelled": false
     }
   ]
